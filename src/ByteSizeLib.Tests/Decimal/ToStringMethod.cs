@@ -171,7 +171,7 @@ namespace ByteSizeLib.Tests.Decimal
             var result = b.ToString("#.#");
 
             // Assert
-            Assert.Equal("-500 KB", result);
+            Assert.Equal((-500).ToString("0 KB"), result);
         }
 
         [Fact]
